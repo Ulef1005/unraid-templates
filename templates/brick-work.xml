@@ -6,9 +6,9 @@
   <Network>bridge</Network>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
-  <Icon>https://raw.githubusercontent.com/Ulef1005/brick-work/main/static/brickwork/icons/icon-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Ulef1005/unraid-templates/main/images/icon-512.png</Icon>
   <WebUI>http://[IP]:[PORT:3333]/</WebUI>
-  <Overview>Brick Work is a workbench for your brick collection. Besides inventory it helps at the table: check a set's parts (Set Inspector), pull the missing parts of many sets from your sorted bulk in one pass (Part Runner), and see which unfinished sets your loose stock can complete (Matchmaker). Sets, minifigures, parts, instructions, boxes, storage, wishlist, prices and orders in one place; import from Brickset, Rebrickable, BrickLink and BrickTracker; a REST API, a CLI and an MCP server. Free and open source (MIT), single user, no account, no telemetry.
+  <Overview>Brick Work is a workbench for your brick collection. Besides inventory it helps at the table: check a set's parts (Set Inspector), pull the missing parts of many sets from your sorted bulk in one pass (Part Runner), and see which unfinished sets your loose stock can complete (Matchmaker). Sets, minifigures, parts, instructions, boxes, storage, wishlist, prices and orders in one place; import from Brickset, Rebrickable, BrickLink and BrickTracker; a REST API, a CLI and an MCP server. Free and open source (MIT), single user, no account, no telemetry. Planned: your sets as 3D models (see the preview picture; not in a release yet).
 
 First start: set a password below and start the container; it creates your empty collection on its own. Then open the WebUI, sign in and press Download the catalogue (no key needed).
 
@@ -21,8 +21,13 @@ The container runs as nobody:users (99:100), so the appdata folder must be writa
   <ExtraSearchTerms>lego brick collection inventory bricklink rebrickable brickset afol sets parts minifigures</ExtraSearchTerms>
   <Requires>Internet access for the catalogue download (Rebrickable's public files, no key).</Requires>
   <License>MIT</License>
-  <Screenshot>https://raw.githubusercontent.com/Ulef1005/brick-work/main/docs/img/readme/1c-sets-desktop-1440-light.png</Screenshot>
-  <Screenshot>https://raw.githubusercontent.com/Ulef1005/brick-work/main/docs/img/readme/3c-picker-pick-390-light.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Ulef1005/unraid-templates/main/images/1-1c-sets-desktop-1440.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Ulef1005/unraid-templates/main/images/2-3e-part-desktop-1440.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Ulef1005/unraid-templates/main/images/3-3c-picker-pick-phone-390.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Ulef1005/unraid-templates/main/images/4-readme-lot-detect-1024.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Ulef1005/unraid-templates/main/images/5-readme-scout-set-1024.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Ulef1005/unraid-templates/main/images/6-readme-order-missing-1024.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Ulef1005/unraid-templates/main/images/7-3d-preview.png</Screenshot>
   <Video>https://www.youtube.com/watch?v=R5Q_6GUB1OQ</Video>
   <ExtraParams>--user 99:100</ExtraParams>
   <Config Name="WebUI port" Target="3333" Default="3333" Mode="tcp" Description="Port of the web interface, the API and the MCP over HTTP." Type="Port" Display="always" Required="true" Mask="false">3333</Config>
